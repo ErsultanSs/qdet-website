@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Тарифы QDET — выберите подходящий план для вашего бизнеса. Базовый тариф бесплатный.">
+    <title>Тарифы — QDET</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">Q</div>
+                <span>QDET</span>
+            </a>
+
+            <nav class="nav">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/pages/accounting.html" class="nav-link">Учётная система</a>
+                <a href="/pages/marketplace.html" class="nav-link">Маркетплейс</a>
+                <a href="/pages/distributors.html" class="nav-link">Для дистрибьюторов</a>
+                <a href="/pages/pricing.html" class="nav-link active">Тарифы</a>
+                <a href="/pages/about.html" class="nav-link">О нас</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+77023713715" class="header-phone">
+                    <span>📞</span>
+                    <span>+7 (702) 371-37-15</span>
+                </a>
+                <div class="lang-switch">
+                    <button class="lang-btn active">Ру</button>
+                    <button class="lang-btn">Қз</button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="/" class="mobile-nav-link">Главная</a>
+            <a href="/pages/accounting.html" class="mobile-nav-link">Учётная система</a>
+            <a href="/pages/marketplace.html" class="mobile-nav-link">Маркетплейс</a>
+            <a href="/pages/distributors.html" class="mobile-nav-link">Для дистрибьюторов</a>
+            <a href="/pages/pricing.html" class="mobile-nav-link active">Тарифы</a>
+            <a href="/pages/about.html" class="mobile-nav-link">О нас</a>
+            <a href="/pages/contact.html" class="mobile-nav-link">Контакты</a>
+        </nav>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1><span class="text-gradient">Тарифы</span></h1>
+            <p>Выберите подходящий тариф для вашего бизнеса. Начните бесплатно и масштабируйтесь по мере роста.</p>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="section">
+        <div class="container">
+            <div class="pricing-grid">
+                <!-- Basic Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Базовый</div>
+                        <div class="pricing-price">Бесплатно</div>
+                        <div class="pricing-description">Для старта и тестирования системы</div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Учёт и продажи</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Мобильное приложение</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Аналитика</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Автоматизация заказов</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Возвраты поставщикам</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Складской учёт</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>AI-распознавание накладных</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Push-уведомления об акциях</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Система скидок и долги</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>WebKassa</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Права доступа</span>
+                        </div>
+                    </div>
+                    <a href="/pages/contact.html" class="btn btn-secondary">Начать бесплатно</a>
+                </div>
+
+                <!-- Standard Plan -->
+                <div class="pricing-card featured">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Стандарт</div>
+                        <div class="pricing-price">9 990 ₸<span>/мес</span></div>
+                        <div class="pricing-description">Для растущего бизнеса</div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Учёт и продажи</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Мобильное приложение</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Аналитика</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Автоматизация заказов</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Возвраты поставщикам</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Складской учёт</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>AI-распознавание накладных</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Push-уведомления об акциях</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Система скидок и долги</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>WebKassa</span>
+                        </div>
+                        <div class="pricing-feature excluded">
+                            <span class="pricing-feature-icon">✗</span>
+                            <span>Права доступа</span>
+                        </div>
+                    </div>
+                    <a href="/pages/contact.html" class="btn btn-primary">Выбрать тариф</a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-name">Премиум</div>
+                        <div class="pricing-price">19 990 ₸<span>/мес</span></div>
+                        <div class="pricing-description">Для активных торговых точек</div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Учёт и продажи</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Мобильное приложение</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Аналитика</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Автоматизация заказов</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Возвраты поставщикам</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Складской учёт</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>AI-распознавание накладных</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Push-уведомления об акциях</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Система скидок и долги</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>WebKassa</span>
+                        </div>
+                        <div class="pricing-feature included">
+                            <span class="pricing-feature-icon">✓</span>
+                            <span>Права доступа</span>
+                        </div>
+                    </div>
+                    <a href="/pages/contact.html" class="btn btn-secondary">Выбрать тариф</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Частые <span class="text-gradient">вопросы</span></h2>
+            </div>
+
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));">
+                <div class="feature-card">
+                    <h3>Можно ли перейти на другой тариф?</h3>
+                    <p>Да, вы можете изменить тариф в любое время. При переходе на более дорогой тариф доплата
+                        рассчитывается пропорционально оставшимся дням.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Есть ли пробный период?</h3>
+                    <p>Базовый тариф бесплатный и не ограничен по времени. Для платных тарифов мы предоставляем 14 дней
+                        бесплатного тестирования.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Как производится оплата?</h3>
+                    <p>Оплатить можно банковской картой, переводом или через Kaspi. Возможна оплата за несколько месяцев
+                        со скидкой.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Нужно ли устанавливать программу?</h3>
+                    <p>Нет, QDET работает в облаке. Вам нужен только браузер или мобильное приложение. Никаких установок
+                        на компьютер.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Безопасны ли мои данные?</h3>
+                    <p>Все данные хранятся на защищённых серверах с ежедневным резервным копированием. Мы используем
+                        шифрование банковского уровня.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Как получить поддержку?</h3>
+                    <p>Наша служба поддержки работает 24/7. Вы можете обратиться через чат в приложении, WhatsApp или по
+                        телефону.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Остались вопросы?</h2>
+                <p>Свяжитесь с нами, и мы поможем выбрать подходящий тариф для вашего бизнеса.</p>
+                <div class="cta-actions">
+                    <a href="/pages/contact.html" class="btn btn-primary btn-lg">Связаться с нами</a>
+                    <a href="tel:+77023713715" class="btn btn-secondary btn-lg">+7 (702) 371-37-15</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">Q</div>
+                        <span>QDET</span>
+                    </a>
+                    <p>Современная B2B-платформа для розничной торговли. Учёт, заказы, автоматизация — всё в одном
+                        месте.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Telegram">📱</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Продукты</h4>
+                    <div class="footer-links">
+                        <a href="/pages/accounting.html">Учётная система</a>
+                        <a href="/pages/marketplace.html">Маркетплейс</a>
+                        <a href="/pages/distributors.html">Для дистрибьюторов</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Компания</h4>
+                    <div class="footer-links">
+                        <a href="/pages/about.html">О нас</a>
+                        <a href="/pages/pricing.html">Тарифы</a>
+                        <a href="/pages/contact.html">Контакты</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <div class="footer-links">
+                        <a href="tel:+77023713715">+7 (702) 371-37-15</a>
+                        <a href="mailto:info@qdet.kz">info@qdet.kz</a>
+                        <span style="color: var(--text-secondary);">г. Алматы, Казахстан</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 QDET. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

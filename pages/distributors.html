@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Решения QDET для дистрибьюторов — управляйте заказами, ценами и акциями. Получите прямой доступ к розничным точкам.">
+    <title>Для дистрибьюторов — QDET</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">Q</div>
+                <span>QDET</span>
+            </a>
+
+            <nav class="nav">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/pages/accounting.html" class="nav-link">Учётная система</a>
+                <a href="/pages/marketplace.html" class="nav-link">Маркетплейс</a>
+                <a href="/pages/distributors.html" class="nav-link active">Для дистрибьюторов</a>
+                <a href="/pages/pricing.html" class="nav-link">Тарифы</a>
+                <a href="/pages/about.html" class="nav-link">О нас</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+77023713715" class="header-phone">
+                    <span>📞</span>
+                    <span>+7 (702) 371-37-15</span>
+                </a>
+                <div class="lang-switch">
+                    <button class="lang-btn active">Ру</button>
+                    <button class="lang-btn">Қз</button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="/" class="mobile-nav-link">Главная</a>
+            <a href="/pages/accounting.html" class="mobile-nav-link">Учётная система</a>
+            <a href="/pages/marketplace.html" class="mobile-nav-link">Маркетплейс</a>
+            <a href="/pages/distributors.html" class="mobile-nav-link active">Для дистрибьюторов</a>
+            <a href="/pages/pricing.html" class="mobile-nav-link">Тарифы</a>
+            <a href="/pages/about.html" class="mobile-nav-link">О нас</a>
+            <a href="/pages/contact.html" class="mobile-nav-link">Контакты</a>
+        </nav>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1><span class="text-gradient">Для дистрибьюторов</span></h1>
+            <p>Получите прямой доступ к сотням розничных точек. Управляйте заказами, ценами и акциями через единую
+                платформу. Увеличивайте продажи без расширения штата.</p>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Почему <span class="text-gradient">QDET</span></h2>
+                <p>Преимущества работы через нашу платформу для дистрибьюторов и оптовых компаний.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Прямой доступ к рознице</h3>
+                    <p>Получите доступ к базе из 500+ активных розничных точек, которые регулярно делают заказы.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Рост продаж</h3>
+                    <p>Увеличивайте продажи за счёт новых каналов сбыта без расходов на торговых представителей.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Автоматизация</h3>
+                    <p>Заказы поступают автоматически. Никаких звонков, согласований и ручного ввода.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Аналитика</h3>
+                    <p>Подробная статистика по продажам, популярным товарам, регионам и клиентам.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🏷️</div>
+                    <h3>Промо и акции</h3>
+                    <p>Запускайте акции и специальные предложения для всех клиентов или отдельных сегментов.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Экономия</h3>
+                    <p>Сократите расходы на содержание торговых представителей и логистику заказов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Details -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="feature-details">
+                <div class="feature-detail-row">
+                    <div class="feature-detail-content">
+                        <h3>Управление каталогом</h3>
+                        <p>Загружайте свои товары на платформу и управляйте ими в удобном интерфейсе. Обновляйте цены,
+                            остатки и описания в реальном времени.</p>
+                        <ul class="feature-detail-list">
+                            <li>Массовая загрузка товаров из Excel</li>
+                            <li>Управление ценами и скидками</li>
+                            <li>Фото и описания товаров</li>
+                            <li>Категоризация и теги</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-image">
+                        <div class="feature-detail-image-placeholder">📦</div>
+                    </div>
+                </div>
+
+                <div class="feature-detail-row reverse">
+                    <div class="feature-detail-content">
+                        <h3>Обработка заказов</h3>
+                        <p>Получайте заказы от розничных точек в реальном времени. Автоматическое уведомление о новых
+                            заказах, удобный интерфейс для обработки.</p>
+                        <ul class="feature-detail-list">
+                            <li>Мгновенные уведомления о заказах</li>
+                            <li>Подтверждение и резервирование</li>
+                            <li>Отслеживание статуса доставки</li>
+                            <li>История всех операций</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-image">
+                        <div class="feature-detail-image-placeholder">📋</div>
+                    </div>
+                </div>
+
+                <div class="feature-detail-row">
+                    <div class="feature-detail-content">
+                        <h3>Маркетинг и продвижение</h3>
+                        <p>Продвигайте свои товары среди розничных клиентов. Push-уведомления, баннеры, специальные
+                            предложения.</p>
+                        <ul class="feature-detail-list">
+                            <li>Push-уведомления об акциях</li>
+                            <li>Рекламные баннеры в приложении</li>
+                            <li>Персональные предложения</li>
+                            <li>Программы лояльности</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-image">
+                        <div class="feature-detail-image-placeholder">📢</div>
+                    </div>
+                </div>
+
+                <div class="feature-detail-row reverse">
+                    <div class="feature-detail-content">
+                        <h3>Аналитика и отчёты</h3>
+                        <p>Принимайте решения на основе данных. Подробная аналитика по продажам, клиентам и товарам.</p>
+                        <ul class="feature-detail-list">
+                            <li>Дашборд с ключевыми метриками</li>
+                            <li>Отчёты по продажам</li>
+                            <li>Анализ клиентской базы</li>
+                            <li>Прогнозирование спроса</li>
+                        </ul>
+                    </div>
+                    <div class="feature-detail-image">
+                        <div class="feature-detail-image-placeholder">📊</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Наши <span class="text-gradient">результаты</span></h2>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-value">500+</div>
+                    <div class="stat-label">Активных магазинов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">30%</div>
+                    <div class="stat-label">Рост продаж партнёров</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">50%</div>
+                    <div class="stat-label">Экономия на логистике</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">24ч</div>
+                    <div class="stat-label">Среднее время доставки</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Integration -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Интеграции</h2>
+                <p>QDET легко интегрируется с вашими существующими системами.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔗</div>
+                    <h3>API</h3>
+                    <p>Полноценный REST API для интеграции с вашей ERP или CRM системой.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>1С</h3>
+                    <p>Готовая интеграция с 1С для автоматического обмена данными.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Excel</h3>
+                    <p>Импорт и экспорт данных в Excel для удобной работы с каталогом.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Станьте нашим партнёром</h2>
+                <p>Получите доступ к новому каналу продаж и увеличьте свою клиентскую базу.</p>
+                <div class="cta-actions">
+                    <a href="/pages/contact.html" class="btn btn-primary btn-lg">Оставить заявку</a>
+                    <a href="tel:+77023713715" class="btn btn-secondary btn-lg">Позвонить нам</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">Q</div>
+                        <span>QDET</span>
+                    </a>
+                    <p>Современная B2B-платформа для розничной торговли. Учёт, заказы, автоматизация — всё в одном
+                        месте.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Telegram">📱</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Продукты</h4>
+                    <div class="footer-links">
+                        <a href="/pages/accounting.html">Учётная система</a>
+                        <a href="/pages/marketplace.html">Маркетплейс</a>
+                        <a href="/pages/distributors.html">Для дистрибьюторов</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Компания</h4>
+                    <div class="footer-links">
+                        <a href="/pages/about.html">О нас</a>
+                        <a href="/pages/pricing.html">Тарифы</a>
+                        <a href="/pages/contact.html">Контакты</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <div class="footer-links">
+                        <a href="tel:+77023713715">+7 (702) 371-37-15</a>
+                        <a href="mailto:info@qdet.kz">info@qdet.kz</a>
+                        <span style="color: var(--text-secondary);">г. Алматы, Казахстан</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 QDET. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

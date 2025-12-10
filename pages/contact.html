@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Контакты QDET — свяжитесь с нами для консультации или оставьте заявку на подключение.">
+    <title>Контакты — QDET</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="/" class="logo">
+                <div class="logo-icon">Q</div>
+                <span>QDET</span>
+            </a>
+
+            <nav class="nav">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="/pages/accounting.html" class="nav-link">Учётная система</a>
+                <a href="/pages/marketplace.html" class="nav-link">Маркетплейс</a>
+                <a href="/pages/distributors.html" class="nav-link">Для дистрибьюторов</a>
+                <a href="/pages/pricing.html" class="nav-link">Тарифы</a>
+                <a href="/pages/about.html" class="nav-link">О нас</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+77023713715" class="header-phone">
+                    <span>📞</span>
+                    <span>+7 (702) 371-37-15</span>
+                </a>
+                <div class="lang-switch">
+                    <button class="lang-btn active">Ру</button>
+                    <button class="lang-btn">Қз</button>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-nav">
+            <a href="/" class="mobile-nav-link">Главная</a>
+            <a href="/pages/accounting.html" class="mobile-nav-link">Учётная система</a>
+            <a href="/pages/marketplace.html" class="mobile-nav-link">Маркетплейс</a>
+            <a href="/pages/distributors.html" class="mobile-nav-link">Для дистрибьюторов</a>
+            <a href="/pages/pricing.html" class="mobile-nav-link">Тарифы</a>
+            <a href="/pages/about.html" class="mobile-nav-link">О нас</a>
+            <a href="/pages/contact.html" class="mobile-nav-link active">Контакты</a>
+        </nav>
+    </div>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1><span class="text-gradient">Контакты</span></h1>
+            <p>Свяжитесь с нами для консультации или оставьте заявку на подключение к платформе QDET.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h3 style="margin-bottom: var(--spacing-lg);">Оставить заявку</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" class="form-input"
+                                placeholder="Как к вам обращаться?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" class="form-input"
+                                placeholder="+7 (___) ___-__-__" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-input"
+                                placeholder="example@mail.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Название компании</label>
+                            <input type="text" id="company" name="company" class="form-input" placeholder="ООО или ИП">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="interest">Что вас интересует?</label>
+                            <select id="interest" name="interest" class="form-input">
+                                <option value="">Выберите...</option>
+                                <option value="accounting">Учётная система</option>
+                                <option value="marketplace">B2B Маркетплейс</option>
+                                <option value="distributor">Решения для дистрибьюторов</option>
+                                <option value="all">Всё вместе</option>
+                                <option value="other">Другое</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" class="form-textarea"
+                                placeholder="Расскажите о вашем бизнесе и что вы хотите автоматизировать..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Отправить
+                            заявку</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📞</div>
+                        <div class="contact-info-text">
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+77023713715">+7 (702) 371-37-15</a></p>
+                            <p style="color: var(--text-muted); margin-top: 4px;">Пн-Пт: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">💬</div>
+                        <div class="contact-info-text">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/77023713715">+7 (702) 371-37-15</a></p>
+                            <p style="color: var(--text-muted); margin-top: 4px;">Быстрый ответ 24/7</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📧</div>
+                        <div class="contact-info-text">
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@qdet.kz">info@qdet.kz</a></p>
+                            <p style="color: var(--text-muted); margin-top: 4px;">Для официальных запросов</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📍</div>
+                        <div class="contact-info-text">
+                            <h4>Адрес</h4>
+                            <p>г. Алматы, Казахстан</p>
+                            <p style="color: var(--text-muted); margin-top: 4px;">Офис работает по записи</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📱</div>
+                        <div class="contact-info-text">
+                            <h4>Telegram</h4>
+                            <p><a href="https://t.me/qdet_kz">@qdet_kz</a></p>
+                            <p style="color: var(--text-muted); margin-top: 4px;">Новости и обновления</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📷</div>
+                        <div class="contact-info-text">
+                            <h4>Instagram</h4>
+                            <p><a href="https://instagram.com/qdet.kz">@qdet.kz</a></p>
+                            <p style="color: var(--text-muted); margin-top: 4px;">Следите за новостями</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header">
+                <h2>Служба <span class="text-gradient">поддержки</span></h2>
+                <p>Мы всегда на связи и готовы помочь с любыми вопросами.</p>
+            </div>
+
+            <div class="features-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>Быстрый ответ</h3>
+                    <p>Среднее время ответа — 15 минут в рабочее время. Мы ценим ваше время.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Обучение</h3>
+                    <p>Бесплатное обучение для всех новых клиентов. Поможем освоить систему за 1 день.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Техподдержка 24/7</h3>
+                    <p>Критические вопросы решаем круглосуточно. Ваш бизнес не должен останавливаться.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="logo">
+                        <div class="logo-icon">Q</div>
+                        <span>QDET</span>
+                    </a>
+                    <p>Современная B2B-платформа для розничной торговли. Учёт, заказы, автоматизация — всё в одном
+                        месте.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Telegram">📱</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Продукты</h4>
+                    <div class="footer-links">
+                        <a href="/pages/accounting.html">Учётная система</a>
+                        <a href="/pages/marketplace.html">Маркетплейс</a>
+                        <a href="/pages/distributors.html">Для дистрибьюторов</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Компания</h4>
+                    <div class="footer-links">
+                        <a href="/pages/about.html">О нас</a>
+                        <a href="/pages/pricing.html">Тарифы</a>
+                        <a href="/pages/contact.html">Контакты</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Контакты</h4>
+                    <div class="footer-links">
+                        <a href="tel:+77023713715">+7 (702) 371-37-15</a>
+                        <a href="mailto:info@qdet.kz">info@qdet.kz</a>
+                        <span style="color: var(--text-secondary);">г. Алматы, Казахстан</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 QDET. Все права защищены.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
